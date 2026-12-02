@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 15:10:18",
+  "generated_at": "2026-12-02 03:10:56",
   "status": {
     "clips_made": 38,
     "vertical_clips": 36,
@@ -99,11 +99,11 @@
     }
   ],
   "briefing": {
-    "date": "Thursday, November 26, 2026",
+    "date": "Tuesday, December 01, 2026",
     "action_items": [
       "Pick your next tech product to test and add it: bolt manage add \"Item\" --lane tech --status testing"
     ],
-    "source": "morning_2026-11-26.md"
+    "source": "morning_2026-12-01.md"
   },
   "peaks": [
     {
