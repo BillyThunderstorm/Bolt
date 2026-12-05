@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05 07:10:01",
+  "generated_at": "2026-12-05 09:10:00",
   "status": {
     "clips_made": 34,
     "vertical_clips": 36,
     "ready_to_post": 37,
-    "recordings_processed": 158,
+    "recordings_processed": 159,
     "api_keys": {
       "twitch": true,
       "obs": true,
@@ -112,7 +112,7 @@
       "end_hour": 9,
       "start_display": "7 AM",
       "end_display": "9 AM",
-      "in_window": true,
+      "in_window": false,
       "active": false
     },
     {
