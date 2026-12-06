@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06 01:10:00",
+  "generated_at": "2026-12-06 03:10:00",
   "status": {
     "clips_made": 58,
     "vertical_clips": 46,
     "ready_to_post": 47,
-    "recordings_processed": 162,
+    "recordings_processed": 163,
     "api_keys": {
       "twitch": true,
       "obs": true,
@@ -99,11 +99,11 @@
     }
   ],
   "briefing": {
-    "date": "Saturday, December 05, 2026",
+    "date": "Sunday, December 06, 2026",
     "action_items": [
       "Pick your next tech product to test and add it: bolt manage add \"Item\" --lane tech --status testing"
     ],
-    "source": "morning_2026-12-05.md"
+    "source": "morning_2026-12-06.md"
   },
   "peaks": [
     {
