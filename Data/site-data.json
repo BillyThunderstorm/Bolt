@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 17:10:00",
+  "generated_at": "2026-12-05 19:10:00",
   "status": {
     "clips_made": 58,
     "vertical_clips": 46,
@@ -99,11 +99,11 @@
     }
   ],
   "briefing": {
-    "date": "Friday, December 04, 2026",
+    "date": "Saturday, December 05, 2026",
     "action_items": [
       "Pick your next tech product to test and add it: bolt manage add \"Item\" --lane tech --status testing"
     ],
-    "source": "morning_2026-12-04.md"
+    "source": "morning_2026-12-05.md"
   },
   "peaks": [
     {
@@ -130,7 +130,7 @@
       "end_hour": 22,
       "start_display": "7 PM",
       "end_display": "10 PM",
-      "in_window": false,
+      "in_window": true,
       "active": false
     }
   ],
